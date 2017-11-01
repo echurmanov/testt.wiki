@@ -3,3 +3,5 @@ Welcome to the testt wiki!
 
 
 И еще какой-то текст
+
+[Ссылка](https://github.com/echurmanov/testt/wiki/Home)
